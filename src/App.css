@@ -94,3 +94,21 @@ li {
 .delete-btn:hover {
   background: darkred;
 }
+.notices {
+  background-color: #fef3c7;
+  padding: 20px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.notices h2 {
+  margin-bottom: 10px;
+}
+
+.notices ul {
+  padding-left: 20px;
+}
+
+.notices li {
+  margin-bottom: 6px;
+}
